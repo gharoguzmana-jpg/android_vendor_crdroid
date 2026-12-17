@@ -2,7 +2,7 @@ PRODUCT_VERSION_MAJOR = 17
 PRODUCT_VERSION_MINOR = 0
 
 # Increase CR Version with each major release.
-CR_VERSION := 13.2
+CR_VERSION := 1.0
 
 # Internal version
 LINEAGE_VERSION := CustDroid-$(PRODUCT_VERSION_MAJOR).$(PRODUCT_VERSION_MINOR)-$(shell date +%Y%m%d)-$(CR_BUILDTYPE)-$(LINEAGE_BUILD)
